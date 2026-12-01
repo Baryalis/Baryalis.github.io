@@ -1,4 +1,3 @@
-
 /* =========================
    CONFIGURATION GÉNÉRALE
 ========================= */
@@ -7,6 +6,7 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 body {
     font-family: Arial, Helvetica, sans-serif;
     background: #e9edf2;
@@ -18,12 +18,13 @@ body {
 /* =========================
    CONTENEUR PRINCIPAL
 ========================= */
-body > header,
+body>header,
 main,
-body > footer {
+body>footer {
     max-width: 1000px;
     margin: auto;
 }
+
 .btn-download {
     display: inline-block;
     padding: 12px 20px;
@@ -34,6 +35,7 @@ body > footer {
     font-weight: bold;
     transition: 0.3s;
 }
+
 .btn-download:hover {
     background: #315f99;
     transform: translateY(-3px);
@@ -75,17 +77,19 @@ body > footer {
 /* =========================
    HEADER
 ========================= */
-body > header {
+body>header {
     background: rgba(32, 43, 60, 0.85);
     color: white;
     padding: 35px;
     border-radius: 12px 12px 0 0;
     border-bottom: 5px solid #4d8de0;
 }
+
 header h1 {
     font-size: 32px;
     letter-spacing: 2px;
-    margin-bottom: 5px;
+}
+
 header h2 {
     font-size: 18px;
     color: #006eff;
@@ -93,6 +97,7 @@ header h2 {
     margin-bottom: 10px;
     margin-top: 5px;
 }
+
 address {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -100,10 +105,12 @@ address {
     font-style: normal;
     font-size: 14px;
 }
+
 address a {
     color: #91bdf5;
     text-decoration: none;
 }
+
 address a:hover {
     text-decoration: underline;
 }
@@ -138,6 +145,7 @@ section {
     /* Transparence des sections */
     background: rgba(255, 255, 255, 0.75);
 }
+
 section h2 {
     color: #202b3c;
     font-size: 18px;
@@ -155,14 +163,17 @@ article {
     padding: 12px 0;
     border-bottom: 1px solid rgba(229, 233, 239, 0.8);
 }
+
 article:last-child {
     border-bottom: none;
 }
+
 article h3 {
     font-size: 16px;
     color: #315f99;
     margin-bottom: 5px;
 }
+
 article p {
     font-size: 14px;
     margin-bottom: 5px;
@@ -174,14 +185,17 @@ article p {
 ul {
     list-style: none;
 }
+
 li {
     font-size: 14px;
     padding: 6px 0;
     border-bottom: 1px solid rgba(237, 240, 244, 0.8);
 }
+
 li:last-child {
     border-bottom: none;
 }
+
 li::before {
     content: "▸";
     color: #4d8de0;
@@ -196,23 +210,29 @@ li::before {
 #profil {
     grid-area: profil;
 }
+
 #competences {
     grid-area: competences;
 }
+
 /* Rangée 2 */
 #formation {
     grid-area: formation;
 }
+
 #qualites {
     grid-area: qualites;
 }
+
 /* Rangée 3 */
 #langues {
     grid-area: langues;
 }
+
 #interets {
     grid-area: interets;
 }
+
 /* Dernière rangée */
 #projets {
     grid-area: projets;
@@ -243,6 +263,7 @@ footer {
         background-attachment: scroll;
         background-size: cover;
     }
+
     main {
         grid-template-columns: 1fr;
 
@@ -261,6 +282,7 @@ footer {
         /* Plus de transparence */
         background: rgba(255, 255, 255, 0.45);
     }
+
     section {
         grid-column: 1;
         grid-row: auto;
@@ -268,12 +290,15 @@ footer {
         /* Sections plus transparentes */
         background: rgba(255, 255, 255, 0.60);
     }
+
     address {
         grid-template-columns: 1fr;
     }
+
     header {
         padding: 25px;
     }
+
     header h1 {
         font-size: 25px;
     }
